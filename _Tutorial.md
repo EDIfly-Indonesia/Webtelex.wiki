@@ -1,0 +1,1 @@
+Tutorial ini dimaksudkan untuk memperkenalkan anda pada aplikasi ESI Webtelex. Ini akan menunjukkan kepada anda bagaimana aplikasi ESI Webtelex membantu  anda melakukan pengiriman Type-B Message langkah demi langkah.
