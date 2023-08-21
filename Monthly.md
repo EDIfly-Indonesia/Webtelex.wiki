@@ -1,3 +1,5 @@
+[Home](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Home) > [Tutorial](https://github.com/EDIfly-Indonesia/Webtelex/wiki/_Tutorial) > [Dashboard](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Dashboard) > Dashboard Monthly
+
 # Dashboard Monthly
 
 Pada halaman Daily ini dapat menampilkan jumlah data pesan yang dikirim maupun diterima pada hari yang telah ditentukan.<br></br>

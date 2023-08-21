@@ -1,0 +1,23 @@
+[Home](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Home) > [Tutorial](https://github.com/EDIfly-Indonesia/Webtelex/wiki/_Tutorial) > [Template](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Template) > Activity Logs
+
+# Activity Logs
+
+Pada halaman ini ditampilkan aktifitas yang dilakukan selama menggunakan aplikasi webtelex ini seperti gambar dibawah ini :
+
+![Logs](https://github.com/EDIfly-Indonesia/Webtelex/blob/main/Halaman/activity%20logs.png)
+
+Menampilkan Informasi :
+
+1. User Aplikasi tersebut
+1. Aktifitas yang dilakukan oleh user tersebut
+1. Alamat IP yang digunakan oleh user
+1. waktu ketika user melakukan aktifitas
+
+![Refresh](https://github.com/EDIfly-Indonesia/Webtelex/blob/main/Button/Refresh%20%26%20Tambah.png)
+
+<blockquote>tersedia tombol Search yang berfungsi untuk mencari daftar Activity Logs dan tombol Refresh memperbarui daftar
+</blockquote>
+
+![button rows](https://github.com/EDIfly-Indonesia/Webtelex/blob/main/Button/rows%20page.png)
+<br></br>
+dan di paling bawah pada halaman ini terdapat tombol yang berfungsi untuk berganti halaman dan membuat tampilan 

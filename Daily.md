@@ -1,4 +1,4 @@
-[Home](https://github.com/EDIfly-Indonesia/Webtelex/wiki/home) > [Tutorial](https://github.com/EDIfly-Indonesia/Webtelex/wiki/_Tutorial) > [Dashboard](https://github.com/EDIfly-Indonesia/Webtelex/wiki/home) > Daily
+[Home](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Home) > [Tutorial](https://github.com/EDIfly-Indonesia/Webtelex/wiki/_Tutorial) > [Dashboard](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Dashboard) > Dashboard Daily
 
 
 # Daily

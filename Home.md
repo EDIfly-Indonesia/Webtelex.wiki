@@ -10,3 +10,6 @@
   - [Telex](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Dashboard)
     - [Inbox](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Inbox)
     - [Sent](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Sent)
+    - [Outbox](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Outbox)
+    - [Draft](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Draft)
+  - [Template](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Template)

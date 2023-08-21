@@ -1,8 +1,8 @@
-[Home](https://github.com/EDIfly-Indonesia/Webtelex/wiki/home) > [Tutorial](https://github.com/EDIfly-Indonesia/Webtelex/wiki/_Tutorial) > Sent
+[Home](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Home) > [Tutorial](https://github.com/EDIfly-Indonesia/Webtelex/wiki/_Tutorial) > Sent
 
 # Sent
 
-Pada Halaman Sent ini kita dapat menampung dan melihat seluruh pesan yang telah dikirimkan kepada penerima secara detail
+Pada Halaman Sent ini kita dapat menampung dan melihat seluruh pesan yang telah terkirim kepada penerima secara detail
 
 ![Sent](https://github.com/EDIfly-Indonesia/Webtelex/blob/main/Halaman/telex%20sent%20daftar.png)
 
@@ -14,7 +14,7 @@ menampilkan informasi :
 5. Subject : menampilkan subjek telex. Subjek telex adalah ringkasan singkat atau judul dari isi telex yang memberikan gambaran mengenai topik atau isu yang dibahas dalam telex tersebut.
 6. Priority : menampilkan prioritas pengiriman telex. Indikasi seberapa penting atau mendesaknya telex tersebut dalam konteks pengiriman dan penanganan.
 7. Corid : menampilkan koordinat telex. Informasi ini berhubungan dengan koordinat geografis atau kode lokasi yang terkait dengan telex, tergantung pada konteks aplikasi.
-8. Actions : Menampilkan fitur untuk meneruskan pesan, megirim ulang pesan dan mencetak pesan yang dikirim
+8. Actions : Menampilkan fitur untuk mengelola pesan tersebut
 <br>
 
 Di halaman ini tersedia fitur filter yang berfungsi untuk mencari pesan yang diinginkan dengan cara :
