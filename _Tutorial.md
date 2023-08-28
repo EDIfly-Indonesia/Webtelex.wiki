@@ -1,1 +1,18 @@
 Tutorial ini dimaksudkan untuk memperkenalkan anda pada aplikasi ESI Webtelex. Ini akan menunjukkan kepada anda bagaimana aplikasi ESI Webtelex membantu  anda melakukan pengiriman Type-B Message langkah demi langkah.
+- [Login](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Login)
+- [Dashboard](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Dashboard)
+    - [Daily](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Daily)
+    - [Monthly](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Monthly)
+- Telex
+    - [Inbox](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Inbox)
+    - [Sent](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Sent)
+    - [Outbox](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Outbox)
+    - [Draft](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Draft)
+      - [Create Draft](https://github.com/EDIfly-Indonesia/Webtelex/wiki/NewDraft)
+- [Template](https://github.com/EDIfly-Indonesia/Webtelex/wiki/Template)
+    - [MVT](https://github.com/EDIfly-Indonesia/Webtelex/wiki/MVT)
+    - [LDM](https://github.com/EDIfly-Indonesia/Webtelex/wiki/LDM)
+    - [FSU](https://github.com/EDIfly-Indonesia/Webtelex/wiki/FSU)
+- Reports
+    - [Daily Report](https://github.com/EDIfly-Indonesia/Webtelex/wiki/DailyReport)
+    - [Monthly Report](https://github.com/EDIfly-Indonesia/Webtelex/wiki/MonthlyReport)
